@@ -134,6 +134,17 @@ $ git pull origin master
 	* [Work Time](./Module5/Lec09-Mon_Nov_23/README.md#work-time)
 	* [Wrap Up & Parting Thoughts](./Module5/Lec09-Mon_Nov_23/README.md#wrap-up--parting-thoughts)
 
+### Module 6 - Front End and Final
+
+10. [Monday, November 30](./Module6/Lec10-Mon_Nov_30/README.md)
+	* [Opening Exercises](./Module6/Lec10-Mon_Nov_30/README.md#opening-exercises)
+	* [Where Is Your ECS Service](./Module6/Lec10-Mon_Nov_30/README.md#where-is-your-ecs-service)
+	* [What Is CI/CD](./Module6/Lec10-Mon_Nov_30/README.md#what-is-cicd)
+	* [Repository Secrets](./Module6/Lec10-Mon_Nov_30/README.md#repository-secrets)
+	* [Reading build-image.yml](./Module6/Lec10-Mon_Nov_30/README.md#reading-build-imageyml)
+	* [Break](./Module6/Lec10-Mon_Nov_30/README.md#break)
+	* [Work Time](./Module6/Lec10-Mon_Nov_30/README.md#work-time)
+
 
 
 ## Creating a comprehensive study guide from individual lecture notes files
