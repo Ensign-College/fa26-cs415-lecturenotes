@@ -42,7 +42,7 @@ At the end of class, answer one of these:
 
 # Opening Exercises
 
-*   Opening song: [Put Your Shoulder to the Wheel](https://www.churchofjesuschrist.org/media/music/songs)
+*   Opening song: [Put Your Shoulder to the Wheel](https://www.churchofjesuschrist.org/media/music/songs/put-your-shoulder-to-the-wheel)
 *   Opening prayer
 
 
@@ -50,7 +50,7 @@ At the end of class, answer one of these:
 
 This week's Ponder pairs Elder Michael A. Dunn's talk "One Percent Better" with Proverbs 21:5. Both are linked from [Ponder and Respond #6](https://ensign.instructure.com/courses/27288/assignments/1629926).
 
-*   Read Proverbs 21:5 together.
+*   Read [Proverbs 21:5](https://www.churchofjesuschrist.org/study/scriptures/ot/prov/21?lang=eng&id=p5#p5) together.
 *   A pipeline runs the same careful steps every time, whether or not we feel like it. What does that teach us about diligence versus haste?
 
 
