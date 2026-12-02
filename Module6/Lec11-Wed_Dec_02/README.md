@@ -6,7 +6,7 @@ CS415 - Wednesday, December 02 - Lecture 11 - Module 6
 * [APIs Keep Changing](#apis-keep-changing)
 * [The Login Endpoint](#the-login-endpoint)
 * [Test, Push, Watch](#test-push-watch)
-* [Break](#break)
+* [NO TITLE <28-break.frag>](#no-title-28-breakfrag)
 * [Work Time](#work-time)
 
 
@@ -34,24 +34,15 @@ At the end of class, answer one of these:
 
 # Opening Exercises
 
-*   Opening song: [Hymns](https://www.churchofjesuschrist.org/media/music/songs)
+*   Opening song: [#203 Angels We Have Heard on High](https://www.churchofjesuschrist.org/media/music/songs/angels-we-have-heard-on-high)
 *   Opening prayer
 
-## Spiritual thought: capable and trusted
+## Spiritual Thought: Capable and Trusted
 
-Ensign College's mission statement, from our syllabus: "To develop capable and trusted disciples of Jesus Christ."
+Ensign College's mission statement is "To develop capable and trusted disciples of Jesus Christ."
 
 *   When someone types their password into a login form we built, they are trusting us with it.
 *   What makes a developer worthy of that trust?
-
-
-## Submitting Today's Exit Ticket
-
-Part of your grade in this class depends upon your attendance. You will help me record your attendance by following these steps:
-
-0.  Find the announcement in our Canvas course titled Module6/Lec11-Wed_Dec_02
-1.  Read it and pick one of the questions to respond to
-2.  Post a response to the announcement
 
 
 # Refresh and Re-run
@@ -109,7 +100,9 @@ This version is a teaching scaffold. Knowing what a production version must chan
 
 # Test, Push, Watch
 
-The loop you will use for every change from now on:
+Young engineers often focus on getting the best result. Wise developers focus first on building a good process, because a good process gives good results again and again. A fix that works once by luck is not sustainable. A process that anybody on your team can follow every time is.
+
+This is the loop you will use for every change from now on:
 
 0.  Run the API locally with `python manage.py runserver`.
 0.  Call the endpoint locally in a browser or Postman and confirm the new behavior.
@@ -118,14 +111,20 @@ The loop you will use for every change from now on:
 0.  On your ECS service's **Tasks** tab, watch the new task start and the old one stop.
 0.  Call the same endpoint through your load balancer's DNS name and confirm the change is live.
 
+## Why the process matters
+
+*   **Each step catches a different kind of mistake.** Local testing catches bugs in your code in seconds. The Actions run catches a failed build or deploy. The Tasks tab shows you a container that will not start. The load balancer check proves your users actually see the change.
+*   **When something breaks, the loop tells you where.** If the endpoint worked locally but the new task keeps stopping, you know the problem is in the container or its configuration, not your view code.
+*   **Skipping a step to save two minutes can cost you an hour.** Problems are cheap to fix early in the loop and expensive to find at the end.
+*   **The same loop works whether the change is small or big.** You do not have to invent a new way to work each time.
+
 ## Think about it
 
 *   If the pipeline deploys automatically, why test locally first?
+*   Which step in this loop would you be most tempted to skip? What could it cost you?
+*   Think of a result you got once but could not repeat. What was missing from your process?
 
 
-# Break
-
-Take 10 minutes.
 
 
 # Work Time
