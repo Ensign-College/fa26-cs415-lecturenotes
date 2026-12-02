@@ -144,6 +144,14 @@ $ git pull origin master
 	* [Reading build-image.yml](./Module6/Lec10-Mon_Nov_30/README.md#reading-build-imageyml)
 	* [Break](./Module6/Lec10-Mon_Nov_30/README.md#break)
 	* [Work Time](./Module6/Lec10-Mon_Nov_30/README.md#work-time)
+11. [Wednesday, December 02](./Module6/Lec11-Wed_Dec_02/README.md)
+	* [Opening Exercises](./Module6/Lec11-Wed_Dec_02/README.md#opening-exercises)
+	* [Refresh and Re-run](./Module6/Lec11-Wed_Dec_02/README.md#refresh-and-re-run)
+	* [APIs Keep Changing](./Module6/Lec11-Wed_Dec_02/README.md#apis-keep-changing)
+	* [The Login Endpoint](./Module6/Lec11-Wed_Dec_02/README.md#the-login-endpoint)
+	* [Test, Push, Watch](./Module6/Lec11-Wed_Dec_02/README.md#test-push-watch)
+	* [Break](./Module6/Lec11-Wed_Dec_02/README.md#break)
+	* [Work Time](./Module6/Lec11-Wed_Dec_02/README.md#work-time)
 
 
 
