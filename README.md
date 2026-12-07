@@ -153,6 +153,17 @@ $ git pull origin master
 	* [NO TITLE <28-break.frag>](./Module6/Lec11-Wed_Dec_02/README.md#no-title-28-breakfrag)
 	* [Work Time](./Module6/Lec11-Wed_Dec_02/README.md#work-time)
 
+### Module 7
+
+12. [Monday, December 07](./Module7/Lec12-Mon_Dec_07/README.md)
+	* [Opening Exercises](./Module7/Lec12-Mon_Dec_07/README.md#opening-exercises)
+	* [Submitting Today's Exit Ticket](./Module7/Lec12-Mon_Dec_07/README.md#submitting-todays-exit-ticket)
+	* [Is Your API Ready](./Module7/Lec12-Mon_Dec_07/README.md#is-your-api-ready)
+	* [One App, Three Kinds of Operating System](./Module7/Lec12-Mon_Dec_07/README.md#one-app-three-kinds-of-operating-system)
+	* [The Front End](./Module7/Lec12-Mon_Dec_07/README.md#the-front-end)
+	* [Break](./Module7/Lec12-Mon_Dec_07/README.md#break)
+	* [Work Time](./Module7/Lec12-Mon_Dec_07/README.md#work-time)
+
 
 
 ## Creating a comprehensive study guide from individual lecture notes files
