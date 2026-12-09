@@ -163,6 +163,13 @@ $ git pull origin master
 	* [The Front End](./Module7/Lec12-Mon_Dec_07/README.md#the-front-end)
 	* [Break](./Module7/Lec12-Mon_Dec_07/README.md#break)
 	* [Work Time](./Module7/Lec12-Mon_Dec_07/README.md#work-time)
+13. [Wednesday, December 09](./Module7/Lec13-Wed_Dec_09/README.md)
+	* [Opening Exercises](./Module7/Lec13-Wed_Dec_09/README.md#opening-exercises)
+	* [Looking Back](./Module7/Lec13-Wed_Dec_09/README.md#looking-back)
+	* [The Final Video](./Module7/Lec13-Wed_Dec_09/README.md#the-final-video)
+	* [Where Are You](./Module7/Lec13-Wed_Dec_09/README.md#where-are-you)
+	* [Host the Website in S3](./Module7/Lec13-Wed_Dec_09/README.md#host-the-website-in-s3)
+	* [Work Time](./Module7/Lec13-Wed_Dec_09/README.md#work-time)
 
 
 
